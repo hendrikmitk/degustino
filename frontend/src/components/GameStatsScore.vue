@@ -16,7 +16,7 @@
 </template>
 
 <script setup>
-import zeropad from '../functions/zeropad';
+import zeropad from '@functions/zeropad';
 
 defineProps({
   score: {

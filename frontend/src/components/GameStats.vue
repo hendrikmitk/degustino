@@ -27,12 +27,12 @@
 
 <script setup>
 import { ref, watch } from 'vue';
-import GameStatsScore from './GameStatsScore.vue';
-import GameStatsTimer from './GameStatsTimer.vue';
-import { useColorState } from '../composables/colorState';
-import { useGameState } from '../composables/gameState';
-import { useStatsState } from '../composables/statsState';
-import getPercentage from '../functions/getPercentage';
+import GameStatsScore from '@components/GameStatsScore.vue';
+import GameStatsTimer from '@components/GameStatsTimer.vue';
+import { useColorState } from '@composables/colorState';
+import { useGameState } from '@composables/gameState';
+import { useStatsState } from '@composables/statsState';
+import getPercentage from '@functions/getPercentage';
 
 const { color, initColor, clearBuffer } = useColorState();
 const { isGameOn, startGame, stopGame } = useGameState();

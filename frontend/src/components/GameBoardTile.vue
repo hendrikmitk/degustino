@@ -18,9 +18,9 @@
 
 <script setup>
 import { ref } from 'vue';
-import { useColorState } from '../composables/colorState';
-import { useGameState } from '../composables/gameState';
-import { useStatsState } from '../composables/statsState';
+import { useColorState } from '@composables/colorState';
+import { useGameState } from '@composables/gameState';
+import { useStatsState } from '@composables/statsState';
 
 const { color, initColor } = useColorState();
 const { isBusy, toggleIsBusy } = useGameState();
