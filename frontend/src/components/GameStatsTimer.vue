@@ -25,7 +25,7 @@
 </template>
 
 <script setup>
-import zeropad from '@/functions/zeropad';
+import zeropad from '../functions/zeropad';
 
 const radius = 54;
 const circumference = radius * 2 * Math.PI;

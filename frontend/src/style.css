@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+/* @import url(''); */
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@theme {
+  --color-gusti-gray-medium: #706c7c;
+  --color-gusti-gray-strong: #2d3254;
+  --color-gusti-orange-light: #f7f1f0;
+  --color-gusti-orange-medium: #fedecc;
+  --color-gusti-orange-strong: #f67b53;
+  --color-gusti-error: #fe0000;
+  --color-gusti-success: #00b800;
+
+  --font-raleway: 'Raleway', 'sans-serif';
+  --font-roboto: 'Roboto', 'sans-serif';
+}

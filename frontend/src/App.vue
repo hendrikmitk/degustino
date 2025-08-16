@@ -16,9 +16,9 @@
 </template>
 
 <script setup>
-import { useGameState } from '@/composables/gameState';
-import GameBoard from '@/components/GameBoard.vue';
-import GameStats from '@/components/GameStats.vue';
+import { useGameState } from './composables/gameState';
+import GameBoard from './components/GameBoard.vue';
+import GameStats from './components/GameStats.vue';
 
 const { isGameOn } = useGameState();
 </script>

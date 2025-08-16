@@ -5,7 +5,7 @@
       'flex aspect-square items-center justify-center rounded-xl',
       isBusy && 'opacity-90 blur-sm',
       isBusy & (shade.id === color.id) &&
-        'opacity-100 ring-6 ring-gusti-success ring-offset-2 blur-none',
+        'opacity-100 ring-2 ring-gusti-success ring-offset-2 blur-none',
       isBusy & miss && 'ring-2 ring-gusti-error ring-offset-4 blur-none',
     ]"
     :style="`background-color: ${shade.hex}`"
@@ -18,9 +18,9 @@
 
 <script setup>
 import { ref } from 'vue';
-import { useColorState } from '@/composables/colorState';
-import { useGameState } from '@/composables/gameState';
-import { useStatsState } from '@/composables/statsState';
+import { useColorState } from '../composables/colorState';
+import { useGameState } from '../composables/gameState';
+import { useStatsState } from '../composables/statsState';
 
 const { color, initColor } = useColorState();
 const { isBusy, toggleIsBusy } = useGameState();
