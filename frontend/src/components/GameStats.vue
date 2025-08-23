@@ -11,7 +11,7 @@
     <div
       class="flex items-center justify-center rounded-b-xl bg-gusti-orange-medium py-2"
     >
-      <span class="text-2xl text-gusti-orange-strong" v-if="isGameOn">
+      <span class="text-2xl text-gusti-orange-strong" v-if="isGameOn && color">
         {{ color.name }}
       </span>
       <button
@@ -34,7 +34,11 @@ import { useGameState } from '@composables/gameState';
 import { useStatsState } from '@composables/statsState';
 import getPercentage from '@functions/getPercentage';
 
-const { color, initColor, clearBuffer } = useColorState();
+const {
+  gameColor: color,
+  initGame: initColor,
+  clearColorBuffer: clearBuffer,
+} = useColorState();
 const { isGameOn, startGame, stopGame } = useGameState();
 const { round, score, resetStats } = useStatsState();
 

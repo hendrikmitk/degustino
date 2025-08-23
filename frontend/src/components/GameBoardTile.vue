@@ -22,7 +22,7 @@ import { useColorState } from '@composables/colorState';
 import { useGameState } from '@composables/gameState';
 import { useStatsState } from '@composables/statsState';
 
-const { color, initColor } = useColorState();
+const { gameColor: color, initGame: initColor } = useColorState();
 const { isBusy, toggleIsBusy } = useGameState();
 const { loseRound, winRound } = useStatsState();
 
